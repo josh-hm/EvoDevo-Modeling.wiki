@@ -5,7 +5,9 @@ There are __ main processes of the model that should be checked to determine tha
 
 1. The generation of agents: Does the generation process create agents with genomes that have roughly a uniform distribution of base-types?
 
-2. The updating and diffusing processes: Given an agent's codons, does the resultant regulatory element concentration match?  Check first that the updating process works, as this is a straight-forward calculation. Then see if the effect of diffusion is right.  Make sure that regulatory elements never get set to a negative value.
+2. The setup process: Given the genomes, do the right number and type of sequences get created?
+
+2. The updating and diffusing processes: Given an agent's gene-sequences --> parts, does the resultant regulatory element concentration match?  Check first that the updating process works, as this is a straight-forward calculation. Then see if the effect of diffusion is right.  Make sure that regulatory elements never get set to a negative value.
 
 3. Parts list: Given an agent's regulatory elements, does the resultant parts list match?
 
